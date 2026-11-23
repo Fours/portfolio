@@ -155,7 +155,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: 'AI Agent: Log Triage',
-    tagline: 'An LLM agent that finds the root cause in production logs, and proves it',
+    tagline: 'LLM agent that finds the root cause in production logs, and proves it',
     description:
       'Given an alert, it investigates: searching logs, pulling context and following traces across services through deterministic tools, then returns ranked root causes with cited log lines and a calibrated confidence. Scored by an eval harness over 96 code-generated incidents with planted red herrings, for accuracy, evidence precision and recall, calibration and cost.',
     aiNote:
@@ -165,7 +165,29 @@ export const projects: Project[] = [
     cta: { label: 'Learn more', href: 'https://log-triage.kylewillett.com' },
   },
   {
-    title: 'Drift: Ambient Music App',
+    title: 'Troupe: Actor System',
+    tagline: 'Akka-style actor framework for TypeScript, running in your browser',
+    description:
+      'An npm package of typed actors with supervision, restarts with backoff and event-sourced persistence on in-memory, SQLite or Postgres journals, with no runtime dependencies. The demo runs a box office on opening night in the page with no server: crash a show, take the journal down, and watch Backstage, the built-in inspector, show the restart, the recovery and every message, with a timeline you can scrub back through.',
+    aiNote:
+      'Spec-driven: milestone specs and 24 decision records set the bar, agents built to them, and ~800 tests at 99% line coverage hold it, each key test proven by breaking the code it guards. Time and chance are injected, so every run replays exactly from a seed.',
+    tech: ['TypeScript', 'Node.js', 'Postgres', 'Vitest', 'Playwright'],
+    image: '/projects/troupe.webp',
+    cta: { label: 'Try the demo', href: 'https://troupe.kylewillett.com' },
+  },  
+  {
+    title: 'Rate Limiter',
+    tagline: 'Open-source, distributed rate limiting for Express',
+    description:
+      'An npm package with five pluggable algorithms (token bucket, leaky bucket, fixed window, sliding window log and sliding window counter), chosen per rule. Limits are shared across instances through Redis with atomic Lua scripts, and an in-memory fallback answers if Redis fails. Load-tested on a three-instance stack at ~40k req/s, with a Prometheus adapter and Grafana dashboard.',
+    aiNote:
+      'Spec-driven: five milestones and 36 decision records set the bar, agents built to them, and the tests proved it: mutation testing (98% of mutants caught), property tests, benchmarks and chaos runs with zero failed requests while Redis was killed under load.',
+    tech: ['TypeScript', 'Node.js', 'Express', 'Redis', 'Lua', 'Vitest', 'k6'],
+    image: '/projects/rate-limiter.webp',
+    cta: { label: 'Try the demo', href: 'https://rate-limiter.kylewillett.com' },
+  },
+  {
+    title: 'Skyloom: Ambient Music App',
     tagline: "A generative canvas for ambient music that's always in tune",
     description:
       'Place drones, chimes, pulses, orbits and textures on an open sky, and they play off each other as slow, evolving music. Notes snap to the chosen scale, and the simulation runs on the audio clock so timing stays exact. Six starting scenes, tape wow and flutter, WAV recording, and every sample synthesized in code.',
@@ -174,29 +196,7 @@ export const projects: Project[] = [
     tech: ['React', 'TypeScript', 'Tone.js', 'Web Audio', 'Canvas 2D'],
     image: '/projects/drift.webp',
     cta: { label: 'Coming soon' },
-  },
-  {
-    title: 'Rate Limiter',
-    tagline: 'Open-source, distributed rate limiting for Express',
-    description:
-      'An npm package with five pluggable algorithms (token bucket, leaky bucket, fixed window, sliding window log and sliding window counter), chosen per rule. Limits are shared across instances through Redis with atomic Lua scripts, and an in-memory fallback answers if Redis fails. Load-tested on a three-instance stack at ~40k req/s, with a Prometheus adapter and Grafana dashboard.',
-    aiNote:
-      'Spec-driven: five milestones and 36 decision records set the bar, agents built to them, and the tests proved it: mutation testing (98% of mutants caught), property tests, benchmarks and chaos runs with zero failed requests while Redis was killed under load.',
-    tech: ['TypeScript', 'Node.js', 'Express', 'Redis', 'Lua', 'Vitest', 'k6', 'Docker'],
-    image: '/projects/rate-limiter.webp',
-    cta: { label: 'Try the demo', href: 'https://rate-limiter.kylewillett.com' },
-  },
-  {
-    title: 'Troupe',
-    tagline: 'An Akka-style actor framework for TypeScript, running live in your browser',
-    description:
-      'An npm package of typed actors with supervision, restarts with backoff and event-sourced persistence on in-memory, SQLite or Postgres journals, with no runtime dependencies. The demo runs a box office on opening night in the page with no server: crash a show, take the journal down, and watch Backstage, the built-in inspector, show the restart, the recovery and every message, with a timeline you can scrub back through.',
-    aiNote:
-      'Spec-driven: milestone specs and 24 decision records set the bar, agents built to them, and ~800 tests at 99% line coverage hold it, each key test proven by breaking the code it guards. Time and chance are injected, so every run replays exactly from a seed.',
-    tech: ['TypeScript', 'Node.js', 'React', 'Postgres', 'SQLite', 'Vitest', 'Playwright'],
-    image: '/projects/troupe.webp',
-    cta: { label: 'Try the demo', href: 'https://troupe.kylewillett.com' },
-  },
+  },  
   {
     title: 'The Tabernacle',
     tagline: 'A walkable 3D reconstruction of the ancient Tabernacle at night',
