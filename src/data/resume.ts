@@ -187,6 +187,17 @@ export const projects: Project[] = [
     cta: { label: 'Try the demo', href: 'https://rate-limiter.kylewillett.com' },
   },
   {
+    title: 'Troupe',
+    tagline: 'An Akka-style actor framework for TypeScript, running live in your browser',
+    description:
+      'An npm package of typed actors with supervision, restarts with backoff and event-sourced persistence on in-memory, SQLite or Postgres journals, with no runtime dependencies. The demo runs a box office on opening night in the page with no server: crash a show, take the journal down, and watch Backstage, the built-in inspector, show the restart, the recovery and every message, with a timeline you can scrub back through.',
+    aiNote:
+      'Spec-driven: milestone specs and 24 decision records set the bar, agents built to them, and ~800 tests at 99% line coverage hold it, each key test proven by breaking the code it guards. Time and chance are injected, so every run replays exactly from a seed.',
+    tech: ['TypeScript', 'Node.js', 'React', 'Postgres', 'SQLite', 'Vitest', 'Playwright'],
+    image: '/projects/troupe.webp',
+    cta: { label: 'Try the demo', href: 'https://troupe.kylewillett.com' },
+  },
+  {
     title: 'The Tabernacle',
     tagline: 'A walkable 3D reconstruction of the ancient Tabernacle at night',
     description:
