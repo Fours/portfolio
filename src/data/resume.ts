@@ -172,7 +172,7 @@ export const projects: Project[] = [
     aiNote:
       'Spec-driven: milestone specs and 24 decision records set the bar, agents built to them, and ~800 tests at 99% line coverage hold it, each key test proven by breaking the code it guards. Time and chance are injected, so every run replays exactly from a seed.',
     tech: ['TypeScript', 'Node.js', 'Postgres', 'Vitest', 'Playwright'],
-    image: '/projects/troupe.webp',
+    image: '/projects/troupe-logo.webp',
     cta: { label: 'Try the demo', href: 'https://troupe.kylewillett.com' },
   },  
   {
