@@ -166,18 +166,18 @@ export const projects: Project[] = [
   },
   {
     title: 'Troupe: Actor System',
-    tagline: 'Akka-style actor framework for TypeScript, running in your browser',
+    tagline: 'Akka-style actors for TypeScript, from a browser tab to a cluster',
     description:
-      'An npm package of typed actors with supervision, restarts with backoff and event-sourced persistence on in-memory, SQLite or Postgres journals, with no runtime dependencies. The demo runs a box office on opening night in the page with no server: crash a show, take the journal down, and watch Backstage, the built-in inspector, show the restart, the recovery and every message, with a timeline you can scrub back through.',
+      'A 1.0 npm package of typed actors with supervision, event-sourced persistence on SQLite or Postgres, and cluster sharding across Node processes, with at most one live instance of each entity. Rehearsal, its deterministic simulator, ran a million seeded runs of a cluster under kills, partitions, drifting clocks and failing disks, and found twenty real bugs, each shrunk to a one-line replay. The demo site runs it all in the page with no server: crash a show, kill nodes, and run Rehearsal yourself.',
     aiNote:
-      'Spec-driven: milestone specs and 24 decision records set the bar, agents built to them, and ~800 tests at 99% line coverage hold it, each key test proven by breaking the code it guards. Time and chance are injected, so every run replays exactly from a seed.',
+      'Spec-driven: 47 decision records set the bar, and ~1,700 tests at 99% line coverage hold it. Contract tests hold every journal and shard store to the same rules, Rehearsal tests on a network that breaks TCP\'s promises as well as one that keeps them, and mutation testing scores the core at 95–100%.',
     tech: ['TypeScript', 'Node.js', 'Postgres', 'Vitest', 'Playwright'],
     image: '/projects/troupe-logo.webp',
     cta: { label: 'Try the demo', href: 'https://troupe.kylewillett.com' },
   },  
   {
     title: 'Steadfast: Durable AI Agents',
-    tagline: 'AI agents that survive crashes, built on Troupe actors, running in your browser',
+    tagline: 'AI agents that survive crashes, built on Troupe actors',
     description:
       "An npm package for AI agents in TypeScript where each run is an event-sourced actor and every model and tool call is a supervised child, so a crash, a deploy or a rate limit loses nothing. Sub-agents, approvals that wait through restarts, and adapters for Claude and OpenAI, with no runtime dependencies. The demo triages an outage in the page with no server and no API key: rate-limit the model, take a tool down or kill the process mid-run, and watch every run come back from its journal, beside Troupe's Backstage.",
     aiNote:
