@@ -176,6 +176,17 @@ export const projects: Project[] = [
     cta: { label: 'Try the demo', href: 'https://troupe.kylewillett.com' },
   },  
   {
+    title: 'Steadfast: Durable AI Agents',
+    tagline: 'AI agents that survive crashes, built on Troupe actors, running in your browser',
+    description:
+      "An npm package for AI agents in TypeScript where each run is an event-sourced actor and every model and tool call is a supervised child, so a crash, a deploy or a rate limit loses nothing. Sub-agents, approvals that wait through restarts, and adapters for Claude and OpenAI, with no runtime dependencies. The demo triages an outage in the page with no server and no API key: rate-limit the model, take a tool down or kill the process mid-run, and watch every run come back from its journal, beside Troupe's Backstage.",
+    aiNote:
+      'Spec-driven: milestone specs and 14 decision records set the bar, agents built to them, and ~550 tests at 98% line coverage hold it, each key test proven by breaking the code it guards. Tests never call a real model: scripted models on virtual time make every run exact.',
+    tech: ['TypeScript', 'React', 'Vitest', 'Playwright'],
+    image: '/projects/steadfast-logo.webp',
+    cta: { label: 'Try the demo', href: 'https://steadfast.kylewillett.com' },
+  },
+  {
     title: 'Rate Limiter',
     tagline: 'Open-source, distributed rate limiting for Express',
     description:
