@@ -187,6 +187,17 @@ export const projects: Project[] = [
     cta: { label: 'Try the demo', href: 'https://steadfast.kylewillett.com' },
   },
   {
+    title: 'Business Diagrammed: Video Pipeline',
+    tagline: 'A YouTube channel where every frame is rendered from code',
+    description:
+      'Business and economics explainers, each built around one animated diagram. A Canvas 2D and WebGL2 engine films every chart with a 3D camera that moves, focuses and blurs like a real one, and headless Chrome renders it frame by frame to ProRes through ffmpeg. Streaming the frames over a WebSocket cut a render from 7 minutes to 86 s. The narration sets the timing: whisper.cpp times each cue in the script against the recording, flags flubs phrase by phrase and writes the captions. Six videos published in the first month.',
+    aiNote:
+      'Built with coding agents to decision records and milestone specs, with ~180 tests on the shared render, narration and analytics tools. Each narration check was added after a real slip, like a false start that reached a published video. The voice is mine, not synthetic.',
+    tech: ['TypeScript', 'WebGL2', 'Canvas 2D', 'Headless Chrome', 'ffmpeg', 'whisper.cpp'],
+    image: '/projects/business-diagrammed.webp',
+    cta: { label: 'Watch the channel', href: 'https://www.youtube.com/@businessdiagrammed' },
+  },
+  {
     title: 'Rate Limiter',
     tagline: 'Open-source, distributed rate limiting for Express',
     description:
