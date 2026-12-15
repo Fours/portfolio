@@ -1,4 +1,4 @@
-import { projects, type Project } from '../data/resume'
+import { additionalProjects, projects, type Project } from '../data/resume'
 import SectionHeading from './SectionHeading'
 import { ArrowUpRightIcon, SparkIcon } from './Icons'
 
@@ -73,6 +73,25 @@ export default function Projects() {
           </article>
         ))}
       </div>
+
+      {additionalProjects.length > 0 && (
+        <div className="more-projects">
+          <h3 className="more-projects-title">Additional projects</h3>
+          <ul className="more-projects-list">
+            {additionalProjects.map((p) => (
+              <li key={p.title}>
+                <a className="more-project" href={p.href} target="_blank" rel="noopener noreferrer">
+                  <span className="more-project-text">
+                    <span className="more-project-name">{p.title}</span>
+                    <span className="more-project-tagline">{p.tagline}</span>
+                  </span>
+                  <ArrowUpRightIcon size={16} />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </section>
   )
 }

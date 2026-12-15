@@ -252,29 +252,26 @@ export const projects: Project[] = [
     image: '/projects/archery-blitz.webp',
     cta: { label: 'Play the game', href: 'https://archery-blitz.kylewillett.com' },
   },
+]
+
+// Smaller projects, listed after the cards as a title, a one-line tagline and a link.
+export type ProjectLink = {
+  title: string
+  tagline: string
+  href: string
+}
+
+export const additionalProjects: ProjectLink[] = [
   {
     title: 'Solar System Explorer',
     tagline: 'An interactive tour of our cosmic neighborhood',
-    description:
-      "A web app for exploring the Sun, planets and their moons, with facts and figures for each, set against an animated heliosphere drawn live on canvas. Features real NASA images of planets.",
-    aiNote:
-      'Built AI-first: I set the product direction, designed the experience and reviewed every change while coding agents wrote most of the implementation.',
-    tech: ['React', 'TypeScript', 'Canvas animation'],
-    image: '/projects/solar-system-explorer.webp',
-    cta: { label: 'Explore the app', href: 'https://solar-system.kylewillett.com' },
+    href: 'https://solar-system.kylewillett.com',
   },
   {
     title: 'quiz()',
     tagline: 'Interview prep, one question at a time',
-    description:
-      'Bite-sized quizzes for practicing software engineering interview questions across a variety of topics. Each answer is scored instantly with a detailed explanation, code samples are syntax-highlighted, and progress is saved in the browser.',
-    aiNote:
-      'Used AI as a content engine: I defined the topics, difficulty and format, then had an agent generate the questions and explanations that I study from and review.',
-    tech: ['React', 'TypeScript', 'Markdown', 'highlight.js'],
-    image: '/projects/software-quizzes.webp',
-    cta: { label: 'Visit the site', href: 'https://quiz.kylewillett.com' },
+    href: 'https://quiz.kylewillett.com',
   },
-  
 ]
 
 export type Job = {
