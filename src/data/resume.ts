@@ -187,6 +187,17 @@ export const projects: Project[] = [
     cta: { label: 'Try the demo', href: 'https://steadfast.kylewillett.com' },
   },
   {
+    title: 'Signal Box: Railway Signalling',
+    tagline: 'Keeps trains apart when the software running them crashes',
+    description:
+      "A cluster sets routes, clears signals and gives each train permission to move that runs out on its own, so if a node dies, trains stop instead of meeting. The demo runs the whole railway in the page, on a live signalling panel with a 3D close-up: kill a node, cut a train's radio, or make a track circuit lie, and scrub back to see what happened. It also runs as real processes on Postgres, where a killed node's part of the railway is back in about 9 seconds.",
+    aiNote:
+      'Spec-driven: seven milestones and 34 decision records set the bar, and ~2,200 tests at 99% line coverage hold it. A seeded fault hunt judges safety on the simulated track, not on what the software believes. It found 67 bugs, none of them two trains meeting, and each replays on the panel. The last 72,000 runs broke no rule.',
+    tech: ['TypeScript', 'React', 'Three.js', 'Node.js', 'Postgres', 'Docker', 'Playwright'],
+    image: '/projects/signal-box.webp',
+    cta: { label: 'Try the demo', href: 'https://signalbox.kylewillett.com' },
+  },
+  {
     title: 'Business Diagrammed: Video Pipeline',
     tagline: 'A YouTube channel where every frame is rendered from code',
     description:
