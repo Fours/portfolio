@@ -43,6 +43,10 @@ cd "$ROOT_DIR"
 echo "==> Building (npm run build)..."
 npm run build
 
+# Vite copies public/ as it is, with any .DS_Store Finder left there. Removed here, not excluded
+# from the sync below: --delete skips excluded files, so a copy already in the bucket would stay.
+find dist -name .DS_Store -delete
+
 # ---- Upload ----------------------------------------------------------------
 # 1) Everything except HTML pages and PDFs: content-hashed filenames, cache forever.
 #    --delete removes stale objects (old bundles) under the prefix.
